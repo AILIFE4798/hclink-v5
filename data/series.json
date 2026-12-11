@@ -1,0 +1,340 @@
+{
+ "SERIES": {
+  "SERIES0": "FLASH Series",
+  "SERIES1": "OTP Series",
+  "SERIES2": "ARM Series",
+  "SERIES3": "MTP Series",
+  "SERIES4": "RISC-V Series"
+ },
+ "FLASH Series": {
+  "SERIES0": "HC88L Series",
+  "SERIES1": "HC88T Series",
+  "SERIES2": "HC89F0 Series",
+  "SERIES3": "HC89F1 Series",
+  "SERIES4": "HC89F3 Series",
+  "SERIES5": "HC89F6 Series",
+  "SERIES6": "HC89F7 Series",
+  "SERIES7": "HC89S Series",
+  "SERIES8": "HC89M3 Series",
+  "SERIES9": "HC8AT3 Series",
+  "SERIES10": "HC8M6 Series",
+  "SERIES11": "SQ8F Series",
+  "SERIES12": "HC89F8 Series",
+  "SERIES13": "HC88F Series",
+  "SERIES14": "HC89F2 Series",
+  "SERIES15": "HC89F9 Series",
+  "SERIES16": "HC89F5 Series"
+ },
+ "HC88L Series": {
+  "TYPE": "0",
+  "MCU0": "HC88L051F4",
+  "MCU1": "HC88L003AF4"
+ },
+ "HC88T Series": {
+  "TYPE": "1",
+  "MCU0": "HC88T3661",
+  "MCU1": "HC88T3671",
+  "MCU2": "HC88T3681"
+ },
+ "HC89F0 Series": {
+  "TYPE": "2",
+  "MCU0": "HC89F0421",
+  "MCU1": "HC89F0421A",
+  "MCU2": "HC89F0431",
+  "MCU3": "HC89F0431A",
+  "MCU4": "HC89F0531",
+  "MCU5": "HC89F0541",
+  "MCU6": "HC89F0650",
+  "MCU7": "HC89F0411P",
+  "MCU8": "HC89F0411A",
+  "MCU9": "HC89F0322",
+  "MCU10": "HC89F0332",
+  "MCU11": "HC89F0312",
+  "MCU12": "HC89F0532",
+  "MCU13": "HC89F0542",
+  "MCU14": "HC89F0431C",
+  "MCU15": "HC89F0543",
+  "MCU16": "HC89F0432A"
+ },
+ "HC89F1 Series": {
+  "TYPE": "3",
+  "MCU0": "HC89F1601",
+  "MCU1": "HC89F1602",
+  "MCU2": "HC89F1602A",
+  "MCU3": "HC89F1603",
+  "MCU4": "HC89F1603A",
+  "MCU5": "HC89F1603P",
+  "MCU6": "HC89F1616",
+  "MCU7": "HC89F105A6C",
+  "MCU8": "HC89F105A7C",
+  "MCU9": "HC89F105A8C",
+  "MCU10": "HC89F1431",
+  "MCU11": "HC89F113BS"
+ },
+ "HC89F3 Series": {
+  "TYPE": "4",
+  "MCU0": "HC89F3421",
+  "MCU1": "HC89F3531",
+  "MCU2": "HC89F3541",
+  "MCU3": "HC89F3650",
+  "MCU4": "HC89F301C",
+  "MCU5": "HC89F302C",
+  "MCU6": "HC89F303C",
+  "MCU7": "HC89F3541B",
+  "MCU8": "HC89F3531B",
+  "MCU9": "HC89F3421B",
+  "MCU10": "HC89F3421C",
+  "MCU11": "HC89F3431C",
+  "MCU12": "HC89F3441C",
+  "MCU13": "HC89F3641"
+ },
+ "HC89S Series": {
+  "TYPE": "5",
+  "MCU0": "HC89S003F4",
+  "MCU1": "HC89S003AF4",
+  "MCU2": "HC89S103K6",
+  "MCU3": "HC89S105K8",
+  "MCU4": "HC89S105S8",
+  "MCU5": "HC89S105C8",
+  "MCU6": "HC89S905",
+  "MCU7": "HC89S905A",
+  "MCU8": "HC89S905T",
+  "MCU9": "HC89S001P",
+  "MCU10": "HC89S001A",
+  "MCU11": "HC89S105AC8",
+  "MCU12": "HC89S105AS8",
+  "MCU13": "HC89S105AK8",
+  "MCU14": "HC89S703",
+  "MCU15": "HC89S702",
+  "MCU16": "HC89S003BF6",
+  "MCU17": "HC89S5840",
+  "MCU18": "HC89S5860",
+  "MCU19": "HC89S5841",
+  "MCU20": "HC89S9210",
+  "MCU21": "HC89S5860B",
+  "MCU22": "HC89S003CF4"
+ },
+ "HC8M6 Series": {
+  "TYPE": "6",
+  "MCU0": "HC8M601",
+  "MCU1": "HC8M602",
+  "MCU2": "HC8M603",
+  "MCU3": "HC8M612"
+ },
+ "HC89M3 Series": {
+  "TYPE": "7",
+  "MCU0": "HC89M301C",
+  "MCU1": "HC89M302C",
+  "MCU2": "HC89M303C"
+ },
+ "HC8AT3 Series": {
+  "TYPE": "8",
+  "MCU0": "HC8AT3541",
+  "MCU1": "HC8AT3541B"
+ },
+ "SQ8F Series": {
+  "TYPE": "9",
+  "MCU0": "SQ8F1332",
+  "MCU1": "SQ8F1322",
+  "MCU2": "SQ8F9316",
+  "MCU3": "SQ8F9320"
+ },
+ "HC89F7 Series": {
+  "TYPE": "10",
+  "MCU0": "HC89F7421B",
+  "MCU1": "HC89F7431B",
+  "MCU2": "HC89F7441B",
+  "MCU3": "HC89F7521B",
+  "MCU4": "HC89F7531B",
+  "MCU5": "HC89F7541B",
+  "MCU6": "HC89F7641B"
+ },
+ "HC89F6 Series": {
+  "TYPE": "11",
+  "MCU0": "HC89F6421B",
+  "MCU1": "HC89F6441B",
+  "MCU2": "HC89F6431B"
+ },
+ "HC89F8 Series": {
+  "TYPE": "12",
+  "MCU0": "HC89F8140",
+  "MCU1": "HC89F8141"
+ },
+ "HC88F Series": {
+  "TYPE": "13",
+  "MCU0": "HC88F0651",
+  "MCU1": "HC88F0661",
+  "MCU2": "HC88F0671",
+  "MCU3": "HC88F0441",
+  "MCU4": "HC88F0551"
+ },
+ "HC89F2 Series": {
+  "TYPE": "14",
+  "MCU0": "HC89F2421",
+  "MCU1": "HC89F2431",
+  "MCU2": "HC89F2441",
+  "MCU3": "HC89F2541"
+ },
+ "HC89F9 Series": {
+  "TYPE": "15",
+  "MCU0": "HC89F9140"
+ },
+ "HC89F5 Series": {
+  "TYPE": "16",
+  "MCU0": "HC89F5421B",
+  "MCU1": "HC89F5431B",
+  "MCU2": "HC89F5441B",
+  "MCU3": "HC89F5521B",
+  "MCU4": "HC89F5531B",
+  "MCU5": "HC89F5541B"
+ },
+ "OTP Series": {
+  "SERIES0": "HC15 Series",
+  "SERIES1": "HC16 Series",
+  "SERIES2": "HC18 Series",
+  "SERIES3": "SQL Series"
+ },
+ "HC15 Series": {
+  "TYPE": "0",
+  "MCU0": "HC15P013A0",
+  "MCU1": "HC15P013A1",
+  "MCU2": "HC15P121B1",
+  "MCU3": "HC15P121E2"
+ },
+ "HC16 Series": {
+  "TYPE": "1",
+  "MCU0": "HC16P013A0",
+  "MCU1": "HC16P015A0",
+  "MCU2": "HC16P015B0",
+  "MCU3": "HC16P100B1",
+  "MCU4": "HC16P122A1",
+  "MCU5": "HC16P122B1",
+  "MCU6": "HC16P012A0"
+ },
+ "HC18 Series": {
+  "TYPE": "2",
+  "MCU0": "HC18P015A0",
+  "MCU1": "HC18P015B0",
+  "MCU2": "HC18P018A0",
+  "MCU3": "HC18P110A0",
+  "MCU4": "HC18P110B0",
+  "MCU5": "HC18P110L",
+  "MCU6": "HC18P115B0",
+  "MCU7": "HC18P122L",
+  "MCU8": "HC18P132L",
+  "MCU9": "HC18P133L",
+  "MCU10": "HC18P134L",
+  "MCU11": "HC18P235L",
+  "MCU12": "HC18P123B1",
+  "MCU13": "HC18P023B1"
+ },
+ "SQL Series": {
+  "TYPE": "3",
+  "MCU0": "SQ013L",
+  "MCU1": "SQ015L",
+  "MCU2": "SQ511B",
+  "MCU3": "SQ2711L",
+  "MCU4": "SQL582XB",
+  "MCU5": "SQL5810",
+  "MCU6": "SQL5811",
+  "MCU7": "SQL5820",
+  "MCU8": "SQL5822"
+ },
+ "MTP Series": {
+  "SERIES0": "HC18M Series",
+  "SERIES1": "HC18E Series"
+ },
+ "HC18M Series": {
+  "TYPE": "0",
+  "MCU0": "HC18M002",
+  "MCU1": "HC18M003",
+  "MCU2": "HC18M121B1",
+  "MCU3": "HC18M121E2",
+  "MCU4": "HC18M301D",
+  "MCU5": "HC18M302D",
+  "MCU6": "HC18M303D",
+  "MCU7": "HC18M5820",
+  "MCU8": "HC18M5821",
+  "MCU9": "HC18M5823",
+  "MCU10": "HC18M5830",
+  "MCU11": "HC18M5833",
+  "MCU12": "HC18M602",
+  "MCU13": "HC18M603",
+  "MCU14": "HC18E121A1",
+  "MCU15": "HC18M8110",
+  "MCU16": "HC18M003A",
+  "MCU17": "HC18M9100",
+  "MCU18": "HC18M8111",
+  "MCU19": "HC18M8120",
+  "MCU20": "HC18M584xA",
+  "MCU21": "HC18M9230",
+  "MCU22": "HC18M9229",
+  "MCU23": "HC18M0341",
+  "MCU24": "HC18M9130",
+  "MCU25": "HC18M8130",
+  "MCU26": "HC18M303F",
+  "MCU27": "HC18M302F",
+  "MCU28": "HC18M301F",
+  "MCU29": "HC18M5830A",
+  "MCU30": "HC18M5831B"
+ },
+ "HC18E Series": {
+  "TYPE": "1",
+  "MCU0": "HC18E8136",
+  "MCU1": "HC18E9120",
+  "MCU2": "HC18E9130"
+ },
+ "ARM Series": {
+  "SERIES0": "HC32F0 Series",
+  "SERIES1": "HC32F1 Series",
+  "SERIES2": "HC32AT Series",
+  "SERIES3": "HC32F8 Series",
+  "SERIES4": "HC32F4 Series"
+ },
+ "HC32F0 Series": {
+  "TYPE": "0",
+  "MCU0": "HC32F030BC8",
+  "MCU1": "HC32F030BR8",
+  "MCU2": "HC32F0653K8T7"
+ },
+ "HC32F1 Series": {
+  "TYPE": "1",
+  "MCU0": "HC32F103BCB",
+  "MCU1": "HC32F103BRB",
+  "MCU2": "HC32F103BVB",
+  "MCU3": "HC32F103CB",
+  "MCU4": "HC32F103RB",
+  "MCU5": "HC32F103VB"
+ },
+ "HC32AT Series": {
+  "TYPE": "2",
+  "MCU0": "HC32AT3781",
+  "MCU1": "HC32AT0781",
+  "MCU2": "HC32AT3781-T",
+  "MCU3": "HC32AT4882"
+ },
+ "HC32F8 Series": {
+  "TYPE": "3",
+  "MCU0": "HC32F8152",
+  "MCU1": "HC32F8154"
+ },
+ "HC32F4 Series": {
+  "TYPE": "4",
+  "MCU0": "HC32F401BXC"
+ },
+ "RISC-V Series": {
+  "SERIES0": "HC32 Series"
+ },
+ "HC32 Series": {
+  "TYPE": "0",
+  "MCU0": "HC32W6810",
+  "MCU1": "HC32W6811",
+  "MCU2": "HC32W6812B",
+  "MCU3": "HC32W6812E",
+  "MCU4": "HC32W5810",
+  "MCU5": "HC32W5811",
+  "MCU6": "HC32W5812B",
+  "MCU7": "HC32W5812E",
+  "MCU8": "HC32W5813"
+ }
+}

@@ -1,0 +1,1333 @@
+{
+ "HC32AT0781": {
+  "MCU": {
+   "Serial": {
+    "value": "0",
+    "comment": "f0 : 0, f1 : 1"
+   },
+   "DeviceType": {
+    "value": "1",
+    "comment": "low : 0,mid : 1, high : 2"
+   },
+   "IDCode": "0x03050410",
+   "RegionAlgorithmSelection": "1"
+  },
+  "ROM": {
+   "SIZE": "0x10000",
+   "WriteProBlock": "1",
+   "CodeStartAddr": "0x00",
+   "OptionStartAddr": "0x40000014",
+   "OptionSize": "0x04"
+  },
+  "SECTOR": {
+   "SIZE": "0x200"
+  },
+  "OPTION_INIT_VALUE": {
+   "0x0000": "0xAA",
+   "0x0001": "0x61",
+   "0x0002": "0xFF",
+   "0x0003": "0xFF"
+  },
+  "OPTION0": {
+   "EN_NAME": "RDP",
+   "CH_NAME": "读保护级别",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0000",
+   "BIT_START": "0",
+   "BIT_END": "7",
+   "ITEM0_NAME": "无保护",
+   "ITEM1_NAME": "读保护",
+   "ITEM2_NAME": "禁止调试/芯片读保护",
+   "ITEM0_VALUE": "0xAA",
+   "ITEM1_VALUE": "0x00",
+   "ITEM2_VALUE": "0xCC"
+  },
+  "OPTION1": {
+   "EN_NAME": "BOR_EN",
+   "CH_NAME": "欠压复位使能",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "0",
+   "BIT_END": "0",
+   "ITEM0_NAME": "禁止可配置欠压复位",
+   "ITEM1_NAME": "使能可配置欠压复位",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "OPTION2": {
+   "EN_NAME": "BORF_LEV",
+   "CH_NAME": "BORF_LEV",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "1",
+   "BIT_END": "2",
+   "Enable": "0",
+   "ITEM0_NAME": "BOR 下降沿电压 1，阈值约为 2.0 V",
+   "ITEM1_NAME": "BOR 下降沿电压 2，阈值约为 2.2 V",
+   "ITEM2_NAME": "BOR 下降沿电压 3，阈值约为 2.5 V",
+   "ITEM3_NAME": "BOR 下降沿电压 4，阈值约为 2.8 V",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1",
+   "ITEM2_VALUE": "2",
+   "ITEM3_VALUE": "3"
+  },
+  "OPTION3": {
+   "EN_NAME": "BORR_LEV",
+   "CH_NAME": "BORR_LEV",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "3",
+   "BIT_END": "4",
+   "Enable": "0",
+   "ITEM0_NAME": "BOR 上升沿电压 1，阈值约为 2.1 V",
+   "ITEM1_NAME": "BOR 上升沿电压 2，阈值约为 2.3 V",
+   "ITEM2_NAME": "BOR 上升沿电压 3，阈值约为 2.6 V",
+   "ITEM3_NAME": "BOR 上升沿电压 4，阈值约为 2.9 V",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1",
+   "ITEM2_VALUE": "2",
+   "ITEM3_VALUE": "3"
+  },
+  "OPTION4": {
+   "EN_NAME": "IWDG_SW",
+   "CH_NAME": "独立看门狗选择",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "5",
+   "BIT_END": "5",
+   "ITEM0_NAME": "硬件独立看门狗",
+   "ITEM1_NAME": "软件独立看门狗",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "OPTION5": {
+   "EN_NAME": "RSTIO",
+   "CH_NAME": "RST 端口功能配置",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "6",
+   "BIT_END": "6",
+   "ITEM0_NAME": "使能 GPIO 端口，RST 功能不可用",
+   "ITEM1_NAME": "使能 RST 端口，GPIO 功能不可用",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "ROOL": {
+   "Address": "0x1FFFF880",
+   "Length": "8"
+  }
+ },
+ "HC32AT3781-T": {
+  "MCU": {
+   "Serial": {
+    "value": "5",
+    "comment": "0 : m0， 1 ： m3, 2 : m0  ,4 : m4  5: M0 - 3781   控制flash算法"
+   },
+   "DeviceType": {
+    "value": "1",
+    "comment": "low : 0,mid : 1, high : 2"
+   },
+   "IDCode": "0x03050410",
+   "RegionAlgorithmSelection": {
+    "value": "1",
+    "comment": "0 : m3  1: m0  4: m4   //控制option界面样式，数据读取修改方式"
+   },
+   "DelayTime": "4",
+   "//VDD": "0;"
+  },
+  "ROM": {
+   "SIZE": "0x20000",
+   "WriteProBlock": "1",
+   "CodeStartAddr": "0x00",
+   "OptionStartAddr": "0x40000014",
+   "OptionSize": "0x08"
+  },
+  "SECTOR": {
+   "SIZE": "0x200"
+  },
+  "OPTION": {
+   "ENABLE": "1",
+   "ADDR0": {
+    "value": "0",
+    "comment": "偏移地址"
+   },
+   "ADDR1": {
+    "value": "12",
+    "comment": "偏移地址"
+   }
+  },
+  "OPTION_INIT_VALUE": {
+   "0x0000": "0xAA",
+   "0x0001": "0x61",
+   "0x0002": "0x00",
+   "0x0003": "0x00",
+   "0x0004": "0xFF",
+   "0x0005": "0xFF",
+   "0x0006": "0xFF",
+   "0x0007": "0xFF"
+  },
+  "OPTION0": {
+   "EN_NAME": "RDP",
+   "CH_NAME": "读保护级别",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0000",
+   "BIT_START": "0",
+   "BIT_END": "7",
+   "ITEM0_NAME": "无保护",
+   "ITEM1_NAME": "读保护",
+   "ITEM2_NAME": "禁止调试/芯片读保护",
+   "ITEM0_VALUE": "0xAA",
+   "ITEM1_VALUE": "0x00",
+   "ITEM2_VALUE": "0xCC"
+  },
+  "OPTION1": {
+   "EN_NAME": "BOR_EN",
+   "CH_NAME": "欠压复位使能",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "0",
+   "BIT_END": "0",
+   "ITEM0_NAME": "禁止可配置欠压复位",
+   "ITEM1_NAME": "使能可配置欠压复位",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "OPTION2": {
+   "EN_NAME": "BORF_LEV",
+   "CH_NAME": "BORF_LEV",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "1",
+   "BIT_END": "2",
+   "Enable": "0",
+   "ITEM0_NAME": "BOR 下降沿电压 1，阈值约为 2.0 V",
+   "ITEM1_NAME": "BOR 下降沿电压 2，阈值约为 2.2 V",
+   "ITEM2_NAME": "BOR 下降沿电压 3，阈值约为 2.5 V",
+   "ITEM3_NAME": "BOR 下降沿电压 4，阈值约为 2.8 V",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1",
+   "ITEM2_VALUE": "2",
+   "ITEM3_VALUE": "3"
+  },
+  "OPTION3": {
+   "EN_NAME": "BORR_LEV",
+   "CH_NAME": "BORR_LEV",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "3",
+   "BIT_END": "4",
+   "Enable": "0",
+   "ITEM0_NAME": "BOR 上升沿电压 1，阈值约为 2.1 V",
+   "ITEM1_NAME": "BOR 上升沿电压 2，阈值约为 2.3 V",
+   "ITEM2_NAME": "BOR 上升沿电压 3，阈值约为 2.6 V",
+   "ITEM3_NAME": "BOR 上升沿电压 4，阈值约为 2.9 V",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1",
+   "ITEM2_VALUE": "2",
+   "ITEM3_VALUE": "3"
+  },
+  "OPTION4": {
+   "EN_NAME": "IWDG_SW",
+   "CH_NAME": "独立看门狗选择",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "5",
+   "BIT_END": "5",
+   "ITEM0_NAME": "硬件独立看门狗",
+   "ITEM1_NAME": "软件独立看门狗",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "OPTION5": {
+   "EN_NAME": "RSTIO",
+   "CH_NAME": "RST 端口功能配置",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "6",
+   "BIT_END": "6",
+   "ITEM0_NAME": "使能 GPIO 端口，RST 功能不可用",
+   "ITEM1_NAME": "使能 RST 端口，GPIO 功能不可用",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "WRITEOPTION": {
+   "ADDR": "0x0004",
+   "SIZE": "4"
+  },
+  "ROOL": {
+   "Address": "0x1FFFF880",
+   "Length": "8"
+  }
+ },
+ "HC32AT3781": {
+  "MCU": {
+   "Serial": {
+    "value": "1",
+    "comment": "f0 : 0, f1 : 1"
+   },
+   "DeviceType": {
+    "value": "1",
+    "comment": "low : 0,mid : 1, high : 2"
+   },
+   "IDCode": "0x03060410"
+  },
+  "ROM": {
+   "SIZE": "0x20000",
+   "WriteProBlock": "1"
+  },
+  "OPTION_EN": {
+   "nRST_STOP": "1",
+   "nRST_STDBY": "1",
+   "WDG_SW": "1",
+   "ReadProtection": "1",
+   "Data 0(H)": "1",
+   "Data 1(H)": "1"
+  },
+  "OPTION_INIT": {
+   "ReadProtection": "0xA5",
+   "nRST_STOP": "1",
+   "nRST_STDBY": "1",
+   "WDG_SW": "1",
+   "Data 0(H)": "0xFF",
+   "Data 1(H)": "0xFF",
+   "WritePro0": "0xFF",
+   "WritePro1": "0xFF",
+   "WritePro2": "0xFF",
+   "WritePro3": "0xFF"
+  }
+ },
+ "HC32AT4882": {
+  "MCU": {
+   "Serial": {
+    "value": "6",
+    "comment": "f0 : 0, f1 : 1"
+   },
+   "DeviceType": {
+    "value": "1",
+    "comment": "low : 0,mid : 1, high : 2"
+   },
+   "IDCode": "0x03050410",
+   "RegionAlgorithmSelection": "4",
+   "VDD": "0",
+   "VddType": "0",
+   "//ENABLE": "0",
+   "//arr": "0x00",
+   "//SIZE": "0x100000"
+  },
+  "ROM": {
+   "SIZE": "0x001F0000",
+   "OptionStartAddr": "0x40023C14",
+   "OptionSize": "0x2C",
+   "WriteProBlock": "1",
+   "UnitSize": "4"
+  },
+  "SECTOR": {
+   "SIZE": "0x400"
+  },
+  "OPTION": {
+   "ENABLE": "1",
+   "ADDR0": {
+    "value": "0",
+    "comment": "偏移地址"
+   },
+   "ADDR1": {
+    "value": "0x30",
+    "comment": "偏移地址"
+   },
+   "ADDR2": {
+    "value": "0x34",
+    "comment": "偏移地址"
+   },
+   "ADDR3": {
+    "value": "0x38",
+    "comment": "偏移地址"
+   },
+   "ADDR4": {
+    "value": "0x3C",
+    "comment": "偏移地址"
+   },
+   "ADDR5": {
+    "value": "0x40",
+    "comment": "偏移地址"
+   },
+   "ADDR6": {
+    "value": "0x44",
+    "comment": "偏移地址"
+   },
+   "ADDR7": {
+    "value": "0x48",
+    "comment": "偏移地址"
+   },
+   "ADDR8": {
+    "value": "0x4C",
+    "comment": "偏移地址"
+   },
+   "ADDR9": {
+    "value": "0x50",
+    "comment": "偏移地址"
+   },
+   "ADDR10": {
+    "value": "0x54",
+    "comment": "偏移地址"
+   }
+  },
+  "OPTION_INIT_VALUE": {
+   "0x0000": "0xEC",
+   "0x0001": "0xAA",
+   "0x0002": "0x00",
+   "0x0003": "0x00"
+  },
+  "OPTION0": {
+   "EN_NAME": "WDG_BOR_LEV",
+   "CH_NAME": "BOR_LEV",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0000",
+   "BIT_START": "2",
+   "BIT_END": "3",
+   "ITEM0_NAME": "BOR 级别 3 (VBOR3)，限电阈值级别 3",
+   "ITEM1_NAME": "BOR 级别 2 (VBOR2)，限电阈值级别 2",
+   "ITEM2_NAME": "BOR 级别 1 (VBOR1)，限电阈值级别 1",
+   "ITEM3_NAME": "BOR 关闭，设置 POR/PDR 复位阈值级别",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1",
+   "ITEM2_VALUE": "2",
+   "ITEM3_VALUE": "3"
+  },
+  "OPTION1": {
+   "EN_NAME": "WDG_SW",
+   "CH_NAME": "WDG_SW",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0000",
+   "BIT_START": "5",
+   "BIT_END": "5",
+   "ITEM0_NAME": "硬件独立看门狗",
+   "ITEM1_NAME": "软件独立看门狗",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "OPTION2": {
+   "EN_NAME": "NRST_STOP",
+   "CH_NAME": "NRST_STOP",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0000",
+   "BIT_START": "6",
+   "BIT_END": "6",
+   "ITEM0_NAME": "进入停止模式时产生复位",
+   "ITEM1_NAME": "不产生复位",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "OPTION3": {
+   "EN_NAME": "NRST_STDBY",
+   "CH_NAME": "独立看门狗选择",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0000",
+   "BIT_START": "7",
+   "BIT_END": "7",
+   "ITEM0_NAME": "进入待机模式时产生复位",
+   "ITEM1_NAME": "不产生复位",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "OPTION4": {
+   "EN_NAME": "RDP",
+   "CH_NAME": "读保护",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "0",
+   "BIT_END": "7",
+   "ITEM0_NAME": "级别0 无保护",
+   "ITEM1_NAME": "级别2芯片保护（禁止调试和从RAM启动）",
+   "ITEM2_NAME": "级别1 存储器读保护（调试功能受限）",
+   "ITEM0_VALUE": "0xAA",
+   "ITEM1_VALUE": "0xCC",
+   "ITEM2_VALUE": "0x00"
+  },
+  "OPTION5": {
+   "EN_NAME": "WRP1EN",
+   "CH_NAME": "WRP1EN",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0002",
+   "BIT_START": "0",
+   "BIT_END": "0",
+   "ITEM0_NAME": "不使能",
+   "ITEM1_NAME": "使能",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "OPTION6": {
+   "EN_NAME": "WRP2EN",
+   "CH_NAME": "WRP2EN",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0002",
+   "BIT_START": "1",
+   "BIT_END": "1",
+   "ITEM0_NAME": "不使能",
+   "ITEM1_NAME": "使能",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "WRITEOPTION": {
+   "TYPE": "1",
+   "ADDR": "0x0004",
+   "SIZE": "4",
+   "COUNT": "10"
+  },
+  "ROOL": {
+   "Address": "0",
+   "Length": "8"
+  }
+ },
+ "HC32F030BC8": {
+  "MCU": {
+   "Serial": {
+    "value": "1",
+    "comment": "f0 : 0, f1 : 1"
+   },
+   "DeviceType": {
+    "value": "1",
+    "comment": "low : 0,mid : 1, high : 2"
+   }
+  },
+  "ROM": {
+   "SIZE": "0x20000",
+   "WriteProBlock": "1"
+  },
+  "OPTION_EN": {
+   "nRST_STOP": "1",
+   "nRST_STDBY": "1",
+   "WDG_SW": "1",
+   "ReadProtection": "1",
+   "Data 0(H)": "1",
+   "Data 1(H)": "1"
+  },
+  "OPTION_INIT": {
+   "ReadProtection": "0xA5",
+   "nRST_STOP": "1",
+   "nRST_STDBY": "1",
+   "WDG_SW": "1",
+   "Data 0(H)": "0xFF",
+   "Data 1(H)": "0xFF",
+   "WritePro0": "0xFF",
+   "WritePro1": "0xFF",
+   "WritePro2": "0xFF",
+   "WritePro3": "0xFF"
+  },
+  "ROOL": {
+   "Address": "0x1FFFF880",
+   "Length": "8"
+  }
+ },
+ "HC32F030BR8": {
+  "MCU": {
+   "Serial": {
+    "value": "1",
+    "comment": "f0 : 0, f1 : 1"
+   },
+   "DeviceType": {
+    "value": "1",
+    "comment": "low : 0,mid : 1, high : 2"
+   }
+  },
+  "ROM": {
+   "SIZE": "0x20000",
+   "WriteProBlock": "1"
+  },
+  "OPTION_EN": {
+   "nRST_STOP": "1",
+   "nRST_STDBY": "1",
+   "WDG_SW": "1",
+   "ReadProtection": "1",
+   "Data 0(H)": "1",
+   "Data 1(H)": "1"
+  },
+  "OPTION_INIT": {
+   "ReadProtection": "0xA5",
+   "nRST_STOP": "1",
+   "nRST_STDBY": "1",
+   "WDG_SW": "1",
+   "Data 0(H)": "0xFF",
+   "Data 1(H)": "0xFF",
+   "WritePro0": "0xFF",
+   "WritePro1": "0xFF",
+   "WritePro2": "0xFF",
+   "WritePro3": "0xFF"
+  },
+  "ROOL": {
+   "Address": "0x1FFFF880",
+   "Length": "8"
+  }
+ },
+ "HC32F0653K8T7": {
+  "MCU": {
+   "Serial": {
+    "value": "0",
+    "comment": "f0 : 0, f1 : 1"
+   },
+   "DeviceType": {
+    "value": "1",
+    "comment": "low : 0,mid : 1, high : 2"
+   },
+   "IDCode": "0x03050410",
+   "RegionAlgorithmSelection": "1",
+   "DelayTime": "1"
+  },
+  "ROM": {
+   "SIZE": "0x10000",
+   "WriteProBlock": "1",
+   "CodeStartAddr": "0x00",
+   "OptionStartAddr": "0x40000014",
+   "OptionSize": "0x04"
+  },
+  "SECTOR": {
+   "SIZE": "0x200"
+  },
+  "OPTION_INIT_VALUE": {
+   "0x0000": "0xAA",
+   "0x0001": "0x61",
+   "0x0002": "0xFF",
+   "0x0003": "0xFF"
+  },
+  "OPTION0": {
+   "EN_NAME": "RDP",
+   "CH_NAME": "读保护级别",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0000",
+   "BIT_START": "0",
+   "BIT_END": "7",
+   "ITEM0_NAME": "无保护",
+   "ITEM1_NAME": "读保护",
+   "ITEM2_NAME": "禁止调试/芯片读保护",
+   "ITEM0_VALUE": "0xAA",
+   "ITEM1_VALUE": "0x00",
+   "ITEM2_VALUE": "0xCC"
+  },
+  "OPTION1": {
+   "EN_NAME": "BOR_EN",
+   "CH_NAME": "欠压复位使能",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "0",
+   "BIT_END": "0",
+   "ITEM0_NAME": "禁止可配置欠压复位",
+   "ITEM1_NAME": "使能可配置欠压复位",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "OPTION2": {
+   "EN_NAME": "BORF_LEV",
+   "CH_NAME": "BORF_LEV",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "1",
+   "BIT_END": "2",
+   "Enable": "0",
+   "ITEM0_NAME": "BOR 下降沿电压 1，阈值约为 2.0 V",
+   "ITEM1_NAME": "BOR 下降沿电压 2，阈值约为 2.2 V",
+   "ITEM2_NAME": "BOR 下降沿电压 3，阈值约为 2.5 V",
+   "ITEM3_NAME": "BOR 下降沿电压 4，阈值约为 2.8 V",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1",
+   "ITEM2_VALUE": "2",
+   "ITEM3_VALUE": "3"
+  },
+  "OPTION3": {
+   "EN_NAME": "BORR_LEV",
+   "CH_NAME": "BORR_LEV",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "3",
+   "BIT_END": "4",
+   "Enable": "0",
+   "ITEM0_NAME": "BOR 上升沿电压 1，阈值约为 2.1 V",
+   "ITEM1_NAME": "BOR 上升沿电压 2，阈值约为 2.3 V",
+   "ITEM2_NAME": "BOR 上升沿电压 3，阈值约为 2.6 V",
+   "ITEM3_NAME": "BOR 上升沿电压 4，阈值约为 2.9 V",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1",
+   "ITEM2_VALUE": "2",
+   "ITEM3_VALUE": "3"
+  },
+  "OPTION4": {
+   "EN_NAME": "IWDG_SW",
+   "CH_NAME": "独立看门狗选择",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "5",
+   "BIT_END": "5",
+   "ITEM0_NAME": "硬件独立看门狗",
+   "ITEM1_NAME": "软件独立看门狗",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "OPTION5": {
+   "EN_NAME": "RSTIO",
+   "CH_NAME": "RST 端口功能配置",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "6",
+   "BIT_END": "6",
+   "ITEM0_NAME": "使能 GPIO 端口，RST 功能不可用",
+   "ITEM1_NAME": "使能 RST 端口，GPIO 功能不可用",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "ROOL": {
+   "Address": "0x1FFFF880",
+   "Length": "8"
+  }
+ },
+ "HC32F103BCB": {
+  "MCU": {
+   "Serial": {
+    "value": "1",
+    "comment": "f0 : 0, f1 : 1"
+   },
+   "DeviceType": {
+    "value": "1",
+    "comment": "low : 0,mid : 1, high : 2"
+   },
+   "IDCode": "0x03050410"
+  },
+  "ROM": {
+   "SIZE": "0x20000",
+   "WriteProBlock": "1"
+  },
+  "OPTION_EN": {
+   "nRST_STOP": "1",
+   "nRST_STDBY": "1",
+   "WDG_SW": "1",
+   "ReadProtection": "1",
+   "Data 0(H)": "1",
+   "Data 1(H)": "1"
+  },
+  "OPTION_INIT": {
+   "ReadProtection": "0xA5",
+   "nRST_STOP": "1",
+   "nRST_STDBY": "1",
+   "WDG_SW": "1",
+   "Data 0(H)": "0xFF",
+   "Data 1(H)": "0xFF",
+   "WritePro0": "0xFF",
+   "WritePro1": "0xFF",
+   "WritePro2": "0xFF",
+   "WritePro3": "0xFF"
+  },
+  "ROOL": {
+   "Address": "0x1FFFF880",
+   "Length": "8"
+  }
+ },
+ "HC32F103BRB": {
+  "MCU": {
+   "Serial": {
+    "value": "1",
+    "comment": "f0 : 0, f1 : 1"
+   },
+   "DeviceType": {
+    "value": "1",
+    "comment": "low : 0,mid : 1, high : 2"
+   },
+   "IDCode": "0x03010410"
+  },
+  "ROM": {
+   "SIZE": "0x20000",
+   "WriteProBlock": "1"
+  },
+  "OPTION_EN": {
+   "nRST_STOP": "1",
+   "nRST_STDBY": "1",
+   "WDG_SW": "1",
+   "ReadProtection": "1",
+   "Data 0(H)": "1",
+   "Data 1(H)": "1"
+  },
+  "OPTION_INIT": {
+   "ReadProtection": "0xA5",
+   "nRST_STOP": "1",
+   "nRST_STDBY": "1",
+   "WDG_SW": "1",
+   "Data 0(H)": "0xFF",
+   "Data 1(H)": "0xFF",
+   "WritePro0": "0xFF",
+   "WritePro1": "0xFF",
+   "WritePro2": "0xFF",
+   "WritePro3": "0xFF"
+  },
+  "ROOL": {
+   "Address": "0x1FFFF880",
+   "Length": "8"
+  }
+ },
+ "HC32F103BVB": {
+  "MCU": {
+   "Serial": {
+    "value": "1",
+    "comment": "f0 : 0, f1 : 1"
+   },
+   "DeviceType": {
+    "value": "1",
+    "comment": "low : 0,mid : 1, high : 2"
+   },
+   "IDCode": "0x03000410"
+  },
+  "ROM": {
+   "SIZE": "0x20000",
+   "WriteProBlock": "1"
+  },
+  "OPTION_EN": {
+   "nRST_STOP": "1",
+   "nRST_STDBY": "1",
+   "WDG_SW": "1",
+   "ReadProtection": "1",
+   "Data 0(H)": "1",
+   "Data 1(H)": "1"
+  },
+  "OPTION_INIT": {
+   "ReadProtection": "0xA5",
+   "nRST_STOP": "1",
+   "nRST_STDBY": "1",
+   "WDG_SW": "1",
+   "Data 0(H)": "0xFF",
+   "Data 1(H)": "0xFF",
+   "WritePro0": "0xFF",
+   "WritePro1": "0xFF",
+   "WritePro2": "0xFF",
+   "WritePro3": "0xFF"
+  },
+  "ROOL": {
+   "Address": "0x1ffff880",
+   "Length": "8"
+  }
+ },
+ "HC32F103CB": {
+  "MCU": {
+   "Serial": {
+    "value": "1",
+    "comment": "f0 : 0, f1 : 1"
+   },
+   "DeviceType": {
+    "value": "1",
+    "comment": "low : 0,mid : 1, high : 2"
+   },
+   "IDCode": "0x03020410"
+  },
+  "ROM": {
+   "SIZE": "0x20000",
+   "WriteProBlock": "1"
+  },
+  "OPTION_EN": {
+   "nRST_STOP": "1",
+   "nRST_STDBY": "1",
+   "WDG_SW": "1",
+   "ReadProtection": "1",
+   "Data 0(H)": "1",
+   "Data 1(H)": "1"
+  },
+  "OPTION_INIT": {
+   "ReadProtection": "0xA5",
+   "nRST_STOP": "1",
+   "nRST_STDBY": "1",
+   "WDG_SW": "1",
+   "Data 0(H)": "0xFF",
+   "Data 1(H)": "0xFF",
+   "WritePro0": "0xFF",
+   "WritePro1": "0xFF",
+   "WritePro2": "0xFF",
+   "WritePro3": "0xFF"
+  },
+  "ROOL": {
+   "Address": "0x1FFFF880",
+   "Length": "8"
+  }
+ },
+ "HC32F103RB": {
+  "MCU": {
+   "Serial": {
+    "value": "1",
+    "comment": "f0 : 0, f1 : 1"
+   },
+   "DeviceType": {
+    "value": "1",
+    "comment": "low : 0,mid : 1, high : 2"
+   },
+   "IDCode": "0x03040410"
+  },
+  "ROM": {
+   "SIZE": "0x20000",
+   "WriteProBlock": "1"
+  },
+  "OPTION_EN": {
+   "nRST_STOP": "1",
+   "nRST_STDBY": "1",
+   "WDG_SW": "1",
+   "ReadProtection": "1",
+   "Data 0(H)": "1",
+   "Data 1(H)": "1"
+  },
+  "OPTION_INIT": {
+   "ReadProtection": "0xA5",
+   "nRST_STOP": "1",
+   "nRST_STDBY": "1",
+   "WDG_SW": "1",
+   "Data 0(H)": "0xFF",
+   "Data 1(H)": "0xFF",
+   "WritePro0": "0xFF",
+   "WritePro1": "0xFF",
+   "WritePro2": "0xFF",
+   "WritePro3": "0xFF[MCU]"
+  },
+  "ROOL": {
+   "Address": "0x1FFFF880",
+   "Length": "8"
+  }
+ },
+ "HC32F103VB": {
+  "MCU": {
+   "Serial": {
+    "value": "1",
+    "comment": "f0 : 0, f1 : 1"
+   },
+   "DeviceType": {
+    "value": "1",
+    "comment": "low : 0,mid : 1, high : 2"
+   },
+   "IDCode": "0x03030410"
+  },
+  "ROM": {
+   "SIZE": "0x20000",
+   "WriteProBlock": "1"
+  },
+  "OPTION_EN": {
+   "nRST_STOP": "1",
+   "nRST_STDBY": "1",
+   "WDG_SW": "1",
+   "ReadProtection": "1",
+   "Data 0(H)": "1",
+   "Data 1(H)": "1"
+  },
+  "OPTION_INIT": {
+   "ReadProtection": "0xA5",
+   "nRST_STOP": "1",
+   "nRST_STDBY": "1",
+   "WDG_SW": "1",
+   "Data 0(H)": "0xFF",
+   "Data 1(H)": "0xFF",
+   "WritePro0": "0xFF",
+   "WritePro1": "0xFF",
+   "WritePro2": "0xFF",
+   "WritePro3": "0xFF"
+  },
+  "ROOL": {
+   "Address": "0x1FFFF880",
+   "Length": "8"
+  }
+ },
+ "HC32F401BXC": {
+  "MCU": {
+   "Serial": {
+    "value": "4",
+    "comment": "f0 : 0, f1 : 1"
+   },
+   "DeviceType": {
+    "value": "1",
+    "comment": "low : 0,mid : 1, high : 2"
+   },
+   "IDCode": "0x03050410",
+   "RegionAlgorithmSelection": "4",
+   "VDD": "0",
+   "VddType": "1"
+  },
+  "EXTERNFLASH": {
+   "ENABLE": "1",
+   "arr": "0x00",
+   "SIZE": "0x100000"
+  },
+  "ROM": {
+   "SIZE": "0x3D000",
+   "OptionStartAddr": "0x40023C14",
+   "OptionSize": "0x14",
+   "WriteProBlock": "1",
+   "UnitSize": "4"
+  },
+  "SECTOR": {
+   "SIZE": {
+    "value": "0x1000",
+    "comment": "注意芯片大小/SIZE 需要整数"
+   }
+  },
+  "OPTION": {
+   "ENABLE": "1",
+   "ADDR0": {
+    "value": "0",
+    "comment": "偏移地址"
+   },
+   "ADDR1": {
+    "value": "32",
+    "comment": "偏移地址"
+   },
+   "ADDR2": {
+    "value": "36",
+    "comment": "偏移地址"
+   },
+   "ADDR3": {
+    "value": "40",
+    "comment": "偏移地址"
+   },
+   "ADDR4": {
+    "value": "44",
+    "comment": "偏移地址"
+   }
+  },
+  "OPTION_INIT_VALUE": {
+   "0x0000": "0xE0",
+   "0x0001": "0xAA",
+   "0x0002": "0x00",
+   "0x0003": "0x00"
+  },
+  "OPTION0": {
+   "EN_NAME": "EOPB0",
+   "CH_NAME": "SRAM扩展模式",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0003",
+   "BIT_START": "6",
+   "BIT_END": "7",
+   "ITEM0_NAME": "片上SRAM 64KB",
+   "ITEM1_NAME": "片上SRAM 128KB",
+   "ITEM2_NAME": "片上SRAM 160KB",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1",
+   "ITEM2_VALUE": "2"
+  },
+  "OPTION1": {
+   "EN_NAME": "WDG_SW",
+   "CH_NAME": "WDG_SW",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0000",
+   "BIT_START": "5",
+   "BIT_END": "5",
+   "ITEM0_NAME": "硬件独立看门狗",
+   "ITEM1_NAME": "软件独立看门狗",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "OPTION2": {
+   "EN_NAME": "NRST_STOP",
+   "CH_NAME": "NRST_STOP",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0000",
+   "BIT_START": "6",
+   "BIT_END": "6",
+   "ITEM0_NAME": "进入停止模式时产生复位",
+   "ITEM1_NAME": "不产生复位",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "OPTION3": {
+   "EN_NAME": "NRST_STDBY",
+   "CH_NAME": "独立看门狗选择",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0000",
+   "BIT_START": "7",
+   "BIT_END": "7",
+   "ITEM0_NAME": "进入待机模式时产生复位",
+   "ITEM1_NAME": "不产生复位",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "OPTION4": {
+   "EN_NAME": "RDP",
+   "CH_NAME": "读保护",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "0",
+   "BIT_END": "7",
+   "ITEM0_NAME": "级别0 无保护",
+   "ITEM1_NAME": "级别2芯片保护（禁止调试和从RAM启动）",
+   "ITEM2_NAME": "级别1 存储器读保护（调试功能受限）",
+   "ITEM0_VALUE": "0xAA",
+   "ITEM1_VALUE": "0xCC",
+   "ITEM2_VALUE": "0x00"
+  },
+  "OPTION5": {
+   "EN_NAME": "WRP1EN",
+   "CH_NAME": "WRP1EN",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0002",
+   "BIT_START": "0",
+   "BIT_END": "0",
+   "ITEM0_NAME": "不使能",
+   "ITEM1_NAME": "使能",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "OPTION6": {
+   "EN_NAME": "WRP2EN",
+   "CH_NAME": "WRP2EN",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0002",
+   "BIT_START": "1",
+   "BIT_END": "1",
+   "ITEM0_NAME": "不使能",
+   "ITEM1_NAME": "使能",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1",
+   "//Enable": "0",
+   "//EN_NAME": "OPTLOCK",
+   "//CH_NAME": "OPTLOCK",
+   "//INIT_VALUE": "0x00",
+   "//ADDR": "0x0000",
+   "//BIT_START": "0",
+   "//BIT_END": "0",
+   "//ITEM0_NAME": "使能",
+   "//ITEM0_VALUE": "0"
+  },
+  "WRITEOPTION": {
+   "ADDR": "0x0004",
+   "SIZE": "4"
+  },
+  "ROOL": {
+   "Address": "0",
+   "Length": "8"
+  }
+ },
+ "HC32F8152": {
+  "MCU": {
+   "Serial": {
+    "value": "0",
+    "comment": "f0 : 0, f1 : 1"
+   },
+   "DeviceType": {
+    "value": "1",
+    "comment": "low : 0,mid : 1, high : 2"
+   },
+   "IDCode": "0x03050410",
+   "RegionAlgorithmSelection": "1",
+   "DelayTime": "1"
+  },
+  "ROM": {
+   "SIZE": "0x10000",
+   "WriteProBlock": "1",
+   "CodeStartAddr": "0x00",
+   "OptionStartAddr": "0x40000014",
+   "OptionSize": "0x04"
+  },
+  "SECTOR": {
+   "SIZE": "0x200"
+  },
+  "OPTION_INIT_VALUE": {
+   "0x0000": "0xAA",
+   "0x0001": "0x61",
+   "0x0002": "0xFF",
+   "0x0003": "0xFF"
+  },
+  "OPTION0": {
+   "EN_NAME": "RDP",
+   "CH_NAME": "读保护级别",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0000",
+   "BIT_START": "0",
+   "BIT_END": "7",
+   "ITEM0_NAME": "无保护",
+   "ITEM1_NAME": "读保护",
+   "ITEM2_NAME": "禁止调试/芯片读保护",
+   "ITEM0_VALUE": "0xAA",
+   "ITEM1_VALUE": "0x00",
+   "ITEM2_VALUE": "0xCC"
+  },
+  "OPTION1": {
+   "EN_NAME": "BOR_EN",
+   "CH_NAME": "欠压复位使能",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "0",
+   "BIT_END": "0",
+   "ITEM0_NAME": "禁止可配置欠压复位",
+   "ITEM1_NAME": "使能可配置欠压复位",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "OPTION2": {
+   "EN_NAME": "BORF_LEV",
+   "CH_NAME": "BORF_LEV",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "1",
+   "BIT_END": "2",
+   "Enable": "0",
+   "ITEM0_NAME": "BOR 下降沿电压 1，阈值约为 2.0 V",
+   "ITEM1_NAME": "BOR 下降沿电压 2，阈值约为 2.2 V",
+   "ITEM2_NAME": "BOR 下降沿电压 3，阈值约为 2.5 V",
+   "ITEM3_NAME": "BOR 下降沿电压 4，阈值约为 2.8 V",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1",
+   "ITEM2_VALUE": "2",
+   "ITEM3_VALUE": "3"
+  },
+  "OPTION3": {
+   "EN_NAME": "BORR_LEV",
+   "CH_NAME": "BORR_LEV",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "3",
+   "BIT_END": "4",
+   "Enable": "0",
+   "ITEM0_NAME": "BOR 上升沿电压 1，阈值约为 2.1 V",
+   "ITEM1_NAME": "BOR 上升沿电压 2，阈值约为 2.3 V",
+   "ITEM2_NAME": "BOR 上升沿电压 3，阈值约为 2.6 V",
+   "ITEM3_NAME": "BOR 上升沿电压 4，阈值约为 2.9 V",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1",
+   "ITEM2_VALUE": "2",
+   "ITEM3_VALUE": "3"
+  },
+  "OPTION4": {
+   "EN_NAME": "IWDG_SW",
+   "CH_NAME": "独立看门狗选择",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "5",
+   "BIT_END": "5",
+   "ITEM0_NAME": "硬件独立看门狗",
+   "ITEM1_NAME": "软件独立看门狗",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "OPTION5": {
+   "EN_NAME": "RSTIO",
+   "CH_NAME": "RST 端口功能配置",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "6",
+   "BIT_END": "6",
+   "ITEM0_NAME": "使能 GPIO 端口，RST 功能不可用",
+   "ITEM1_NAME": "使能 RST 端口，GPIO 功能不可用",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "ROOL": {
+   "Address": "0x1FFFF880",
+   "Length": "8"
+  }
+ },
+ "HC32F8154": {
+  "MCU": {
+   "Serial": {
+    "value": "0",
+    "comment": "f0 : 0, f1 : 1"
+   },
+   "DeviceType": {
+    "value": "1",
+    "comment": "low : 0,mid : 1, high : 2"
+   },
+   "IDCode": "0x03050410",
+   "RegionAlgorithmSelection": "1",
+   "DelayTime": "1"
+  },
+  "ROM": {
+   "SIZE": "0x10000",
+   "WriteProBlock": "1",
+   "CodeStartAddr": "0x00",
+   "OptionStartAddr": "0x40000014",
+   "OptionSize": "0x04"
+  },
+  "SECTOR": {
+   "SIZE": "0x200"
+  },
+  "OPTION_INIT_VALUE": {
+   "0x0000": "0xAA",
+   "0x0001": "0x61",
+   "0x0002": "0xFF",
+   "0x0003": "0xFF"
+  },
+  "OPTION0": {
+   "EN_NAME": "RDP",
+   "CH_NAME": "读保护级别",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0000",
+   "BIT_START": "0",
+   "BIT_END": "7",
+   "ITEM0_NAME": "无保护",
+   "ITEM1_NAME": "读保护",
+   "ITEM2_NAME": "禁止调试/芯片读保护",
+   "ITEM0_VALUE": "0xAA",
+   "ITEM1_VALUE": "0x00",
+   "ITEM2_VALUE": "0xCC"
+  },
+  "OPTION1": {
+   "EN_NAME": "BOR_EN",
+   "CH_NAME": "欠压复位使能",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "0",
+   "BIT_END": "0",
+   "ITEM0_NAME": "禁止可配置欠压复位",
+   "ITEM1_NAME": "使能可配置欠压复位",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "OPTION2": {
+   "EN_NAME": "BORF_LEV",
+   "CH_NAME": "BORF_LEV",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "1",
+   "BIT_END": "2",
+   "Enable": "0",
+   "ITEM0_NAME": "BOR 下降沿电压 1，阈值约为 2.0 V",
+   "ITEM1_NAME": "BOR 下降沿电压 2，阈值约为 2.2 V",
+   "ITEM2_NAME": "BOR 下降沿电压 3，阈值约为 2.5 V",
+   "ITEM3_NAME": "BOR 下降沿电压 4，阈值约为 2.8 V",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1",
+   "ITEM2_VALUE": "2",
+   "ITEM3_VALUE": "3"
+  },
+  "OPTION3": {
+   "EN_NAME": "BORR_LEV",
+   "CH_NAME": "BORR_LEV",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "3",
+   "BIT_END": "4",
+   "Enable": "0",
+   "ITEM0_NAME": "BOR 上升沿电压 1，阈值约为 2.1 V",
+   "ITEM1_NAME": "BOR 上升沿电压 2，阈值约为 2.3 V",
+   "ITEM2_NAME": "BOR 上升沿电压 3，阈值约为 2.6 V",
+   "ITEM3_NAME": "BOR 上升沿电压 4，阈值约为 2.9 V",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1",
+   "ITEM2_VALUE": "2",
+   "ITEM3_VALUE": "3"
+  },
+  "OPTION4": {
+   "EN_NAME": "IWDG_SW",
+   "CH_NAME": "独立看门狗选择",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "5",
+   "BIT_END": "5",
+   "ITEM0_NAME": "硬件独立看门狗",
+   "ITEM1_NAME": "软件独立看门狗",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "OPTION5": {
+   "EN_NAME": "RSTIO",
+   "CH_NAME": "RST 端口功能配置",
+   "INIT_VALUE": "0x00",
+   "ADDR": "0x0001",
+   "BIT_START": "6",
+   "BIT_END": "6",
+   "ITEM0_NAME": "使能 GPIO 端口，RST 功能不可用",
+   "ITEM1_NAME": "使能 RST 端口，GPIO 功能不可用",
+   "ITEM0_VALUE": "0",
+   "ITEM1_VALUE": "1"
+  },
+  "ROOL": {
+   "Address": "0x1FFFF880",
+   "Length": "8"
+  }
+ },
+ "HC88L051F4": {}
+}

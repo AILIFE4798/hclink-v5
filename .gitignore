@@ -1,0 +1,7 @@
+# derived from vendor binaries / large: keep local
+/re/
+/vendor/
+*.bin
+*.elf
+*.o
+__pycache__/

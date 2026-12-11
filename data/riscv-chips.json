@@ -1,0 +1,255 @@
+{
+ "HC18M302F": {},
+ "HC32W5810": {
+  "MCU": {
+   "CP_ID": "0xF0",
+   "CP_ID_ADDR": "0x1F803F24"
+  },
+  "FLASH": {
+   "SIZE": "0x2000000",
+   "ARR": "0x10000000",
+   "Valid": "1"
+  },
+  "OTP": {
+   "SIZE": "0x4000",
+   "ARR": "0x1f800000",
+   "Valid": "1"
+  },
+  "RAM": {
+   "SIZE": "0x4000",
+   "ARR": "0x20000000",
+   "Valid": "1"
+  },
+  "BOOTLOADER": {
+   "ARR": "0x1F803F80"
+  },
+  "SPECIAL": {
+   "Retain_the_power_off": "0"
+  }
+ },
+ "HC32W5811": {
+  "MCU": {
+   "CP_ID": "0xF0",
+   "CP_ID_ADDR": "0x1F803F24"
+  },
+  "FLASH": {
+   "SIZE": "0x2000000",
+   "ARR": "0x10000000",
+   "Valid": "1"
+  },
+  "OTP": {
+   "SIZE": "0x4000",
+   "ARR": "0x1f800000",
+   "Valid": "1"
+  },
+  "RAM": {
+   "SIZE": "0x4000",
+   "ARR": "0x20000000",
+   "Valid": "1"
+  },
+  "BOOTLOADER": {
+   "ARR": "0x1F803F80"
+  },
+  "SPECIAL": {
+   "Retain_the_power_off": "0"
+  }
+ },
+ "HC32W5812B": {
+  "MCU": {
+   "CP_ID": "0xF0",
+   "CP_ID_ADDR": "0x1F803F24"
+  },
+  "FLASH": {
+   "SIZE": "0x2000000",
+   "ARR": "0x10000000",
+   "Valid": "1"
+  },
+  "OTP": {
+   "SIZE": "0x4000",
+   "ARR": "0x1f800000",
+   "Valid": "0"
+  },
+  "RAM": {
+   "SIZE": "0x4000",
+   "ARR": "0x20000000",
+   "Valid": "1"
+  },
+  "BOOTLOADER": {
+   "ARR": "0x1F803F80"
+  },
+  "SPECIAL": {
+   "Retain_the_power_off": "1"
+  }
+ },
+ "HC32W5812E": {
+  "MCU": {
+   "CP_ID": "0xF0",
+   "CP_ID_ADDR": "0x1F803F24"
+  },
+  "FLASH": {
+   "SIZE": "0x2000000",
+   "ARR": "0x10000000",
+   "Valid": "1"
+  },
+  "OTP": {
+   "SIZE": "0x4000",
+   "ARR": "0x1f800000",
+   "Valid": "0"
+  },
+  "RAM": {
+   "SIZE": "0x4000",
+   "ARR": "0x20000000",
+   "Valid": "1"
+  },
+  "BOOTLOADER": {
+   "ARR": "0x1F803F80"
+  },
+  "SPECIAL": {
+   "Retain_the_power_off": "0"
+  }
+ },
+ "HC32W5813": {
+  "MCU": {
+   "CP_ID": "0xF0",
+   "CP_ID_ADDR": "0x1F803F24"
+  },
+  "FLASH": {
+   "SIZE": "0x2000000",
+   "ARR": "0x10000000",
+   "Valid": "1"
+  },
+  "OTP": {
+   "SIZE": "0x4000",
+   "ARR": "0x1f800000",
+   "Valid": "0"
+  },
+  "RAM": {
+   "SIZE": "0x4000",
+   "ARR": "0x20000000",
+   "Valid": "1"
+  },
+  "BOOTLOADER": {
+   "ARR": "0x1F803F80",
+   "TYPE": "1"
+  },
+  "VERIFY": {
+   "TYPE": "1"
+  },
+  "SPECIAL": {
+   "Retain_the_power_off": "1"
+  }
+ },
+ "HC32W6810": {
+  "MCU": {
+   "CP_ID": "0xF1",
+   "CP_ID_ADDR": "0x1F803F24",
+   "Default": "1"
+  },
+  "FLASH": {
+   "SIZE": "0x2000000",
+   "ARR": "0x10000000",
+   "Valid": "1"
+  },
+  "OTP": {
+   "SIZE": "0x4000",
+   "ARR": "0x1f800000",
+   "Valid": "1"
+  },
+  "RAM": {
+   "SIZE": "0x4000",
+   "ARR": "0x20000000",
+   "Valid": "1"
+  },
+  "BOOTLOADER": {
+   "ARR": "0x1F803F80"
+  },
+  "SPECIAL": {
+   "Retain_the_power_off": "0"
+  }
+ },
+ "HC32W6811": {
+  "MCU": {
+   "CP_ID": "0xF1",
+   "CP_ID_ADDR": "0x1F803F24"
+  },
+  "FLASH": {
+   "SIZE": "0x2000000",
+   "ARR": "0x10000000",
+   "Valid": "1"
+  },
+  "OTP": {
+   "SIZE": "0x4000",
+   "ARR": "0x1f800000",
+   "Valid": "1"
+  },
+  "RAM": {
+   "SIZE": "0x4000",
+   "ARR": "0x20000000",
+   "Valid": "1"
+  },
+  "BOOTLOADER": {
+   "ARR": "0x1F803F80"
+  },
+  "SPECIAL": {
+   "Retain_the_power_off": "0"
+  }
+ },
+ "HC32W6812B": {
+  "MCU": {
+   "CP_ID": "0xF1",
+   "CP_ID_ADDR": "0x1F803F24"
+  },
+  "FLASH": {
+   "SIZE": "0x2000000",
+   "ARR": "0x10000000",
+   "Valid": "1"
+  },
+  "OTP": {
+   "SIZE": "0x4000",
+   "ARR": "0x1f800000",
+   "Valid": "0"
+  },
+  "RAM": {
+   "SIZE": "0x4000",
+   "ARR": "0x20000000",
+   "Valid": "1"
+  },
+  "BOOTLOADER": {
+   "ARR": "0x1F803F80"
+  },
+  "24GTEST": {
+   "ENABLE": "1",
+   "file": "24g_test_0x20000000"
+  },
+  "SPECIAL": {
+   "Retain_the_power_off": "1"
+  }
+ },
+ "HC32W6812E": {
+  "MCU": {
+   "CP_ID": "0xF1",
+   "CP_ID_ADDR": "0x1F803F24"
+  },
+  "FLASH": {
+   "SIZE": "0x2000000",
+   "ARR": "0x10000000",
+   "Valid": "1"
+  },
+  "OTP": {
+   "SIZE": "0x4000",
+   "ARR": "0x1f800000",
+   "Valid": "0"
+  },
+  "RAM": {
+   "SIZE": "0x4000",
+   "ARR": "0x20000000",
+   "Valid": "1"
+  },
+  "BOOTLOADER": {
+   "ARR": "0x1F803F80"
+  },
+  "SPECIAL": {
+   "Retain_the_power_off": "0"
+  }
+ }
+}
